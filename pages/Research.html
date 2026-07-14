@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="This is a description of the web site">
+    <title>Website</title>
+    <link rel="stylesheet" href="../css/styles.css">  
+</head>
+<body> 
+
+
+    <style>
+        *{
+            box-sizing: border-box;         /*defines box sizing*/
+        }
+        body{
+            background-color: rgb(186, 185, 185);
+        }
+        h1{
+            margin-top: 8%;
+            font-weight: bolder;
+        }
+        h2{
+            font-size: 30px;
+            margin-bottom: 2%;
+        }
+        .column{
+            margin-top: 2%;
+            margin-bottom: 2%;
+            float: left;        
+            width: 50%;            /*sets width*/
+            padding: 10px;
+        }
+        .row::after{
+            content: "";
+            display: table;  /*displays*/
+            clear: both;
+        }
+        p{
+            margin-bottom: 2%;
+            font-size: large;
+        }
+        .column img:hover {
+             transform: scale(1.2); 
+             box-shadow: 0px 5px 15px #222; 
+        }
+
+          /* table styling */
+          table {
+            width: 80%;
+            margin-top: 5%;
+            margin-bottom: 5%;
+            margin-left: 10%;
+            border-collapse: collapse;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border: 2px solid #f0a500;
+        }
+
+        th {
+            background-color: #222;
+            color: white;
+            font-size: 22px;
+        }
+
+        td {
+            background-color: #fff;
+            font-size: 18px;
+        }
+        td a {
+            text-decoration: none;
+            color: #222;
+            font-weight: bold;
+            transition: color 0.3s ease-in-out;
+        }
+
+        td a:hover {
+            color: #f0a500;
+        }
+        table{
+            transform: scale(1.2);
+  box-shadow: 0px 5px 15px #222;
+        }
+    </style>
+</head>
+<body>
+
+    <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="../Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li> <a href="../pages/Blog.html">Blog</a></li>
+                <li> <a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li>  <a href="../pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+
+    <section>
+    <!--Research Section-->
+    <h1 style="text-align: center; font-size: 45px;">Research Section</h1>
+    <h4 style="text-align: center; font-size: 25px;">In this page, there are all the reference image of different websites and the part of our webpage that we have taking inspiration from the reference website. Different sections of our website are inspired from already existing websites and below we have given and explained what similarities are there in our website and the reference website.</h4>
+    <div class="row">
+        <div class="column">                   <!--Reference and our page images-->
+          <h2>Reference page</h2> <img src="../Pictures/referanceHome.png" width="95%">
+        </div>
+        <div class="column">
+            <h2>Our page</h2>   <img src="../Pictures/Home.png" width="95%">
+        </div>
+        <p style="border: 1px solid black; font-size: 21px;" >Here, in the official website of Apple we can see that there is an navigation bar which sticks at the top of the webpage all the time even if we scroll down the webpage the navigation bar will still be at its place and will continuously show in the screen. Just like that, in our homepage we have added the same feature of navigation bar where the navigation bar sticks at the top no matter whatever movement is done in the page but in our page the navigation bar is slightly more transparent and blurry then the apples website and the size of the navigation bar in our website is also larger.</p>
+        <div class="column">                   <!--Reference and our page images-->
+            <h2>Reference page</h2> <img src="../Pictures/referencesHome2.png" width="95%">
+          </div>
+          <div class="column">
+              <h2>Our page</h2>   <img src="../Pictures/Home2.png" width="95%">
+          </div>
+          <p style="border: 1px solid black;font-size: 21px;" >Here, in the Titans website we can see that the footer section contains contact us section social media icons and logo section.In our footer section, there is a contact section where location of the shop mobile number and other details are included and in our footer page we also have this section where location and number are added and in the right corner.</p>
+          <div class="column">                   <!--Reference and our page images-->
+            <h2>Reference page</h2> <img src="../Pictures/referenceBlog.jpeg" width="95%">
+          </div>
+          <div class="column">
+              <h2>Our page</h2>   <img src="../Pictures/Blog.png" width="95%">
+          </div>
+          <p style="border: 1px solid black;font-size: 21px;" >Here, in the page of WWF we can see that different section for three different blog are distributed and when we click on any one of those section we go to a different page where all the blog content related to that topic shows up. And in our page we have also implemented the same logic for three different block we have made three different sections and when we click on anyone of them we go to a different page.</p>
+          <div class="column">                   <!--Reference and our page images-->
+            <h2>Reference page</h2> <img src="../Pictures/referanceProduct.png" width="95%">
+          </div>
+          <div class="column">
+              <h2>Our page</h2>   <img src="../Pictures/product.png" width="95%">
+          </div>
+          <p style="border: 1px solid black;font-size: 21px;" >Here, in the Tesla website we can see that their is only one product that covers the whole page. In our page, we also have given one complete section to oone product so that the viewing experence of the end user is not spoiled.</p>
+          <div class="column">                   <!--Reference and our page images-->
+            <h2>Reference page</h2> <img src="../Pictures/referanceAbout.png" width="95%">
+          </div>
+          <div class="column">
+              <h2>Our page</h2>   <img src="../Pictures/About.png" width="95%">
+          </div>
+          <p style="border: 1px solid black;font-size: 21px;" >Here, in the reference piece of ideo website there are sections divided for giving information regarding the organisation. And our about us page also have very similarity to the website we have kept three different section that tells us about watch sales, customisation and warranty/guarantee and gives us a basic information regarding our website and the offers provided by the company.</p>
+    </div>
+   </div>
+
+
+   <section>
+   <!--table-->
+   <h1 style="text-align: center;  font-size: 35px; font-weight: bolder;">Reference page  links</h1>
+   <p style="text-align: center;  font-size: 25px;">Following are the links of all the reference pages.</p>
+   <table>
+    <tr>
+        <th>Nav bar</th>
+        <th>Footer</th>
+        <th>Blog</th>
+        <th>Product</th>
+        <th>About</th>
+    </tr>
+    <tr>
+        <td><a href="https://www.apple.com/">Apple.com</a></td>
+        <td><a href="https://www.titannepal.com/?utm_source=STC_google&utm_medium=BrandSearch&utm_campaign=21380941130&utm_content=165146849444&utm_term=titan%20online&gadid=702502368623&gad_source=1&gclid=CjwKCAiAqfe8BhBwEiwAsne6gUxTZ-wXAnBlw52nMfjc7f20tvKKYnkRh0D_uKFD5_oMWwwHn_mEIRoCdoQQAvD_BwE">Titan.com</a></td>
+        <td><a href="https://www.wwfnepal.org/">WWF.com</a></td>
+        <td><a href="https://www.tesla.com/">Tesla.com</a></td>
+        <td><a href="https://www.ideo.com/">Ideo.com</a></td>
+    </tr>
+</table>
+</section>
+
+     <!--Footer section-->
+     <footer>
+        <div class="footer">
+            <h2>CRONOZ</h2>
+            <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li><a href="../pages/Blog.html">Blog</a></li>
+                <li><a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li><a href="../pages/about-us.html">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Services</h2>
+            <ul>
+                <li>Digital Watches</li>
+                <li>Automatic Watches</li>
+                <li>Luxury Watches</li>
+                <li>Sports Watches</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Contacts</h2>
+            <p>+977 9876537843</p>
+            <p>977-01928762</p>
+            <p>Kamal Marga, Kathmandu</p>
+        </div>
+    
+        <div class="footer follow">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <img src="../Pictures/facebok.png" alt="Facebook">
+                <img src="../Pictures/instagram.png" alt="Instagram">
+                <img src="../Pictures/twiter.png" alt="Twitter">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

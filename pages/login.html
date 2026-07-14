@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="This is a description of the web site">
+    <title>Website</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../JavaScript/Script.js"></script>
+</head>
+<body>
+
+    <!--internal css-->
+    <style>
+        body {
+            
+            background-image: url(../Pictures/S10.jpg);
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            height: 700px;
+            background-color: #ffffff;
+        }
+        .login-container {
+            background: rgb(208, 207, 207);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 500px;
+            height: 400px;
+            margin: 150px auto 50px;
+            background: rgba(0, 0,0,0.6);
+            text-align: center;
+            padding: 35px;
+            border: 3px splid #fff;
+            border-radius: 70px 0 70px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 3cap 30px rgba(0,0,0,15);
+        }
+        h2{
+            color: #ffffff;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #000000;
+            border-radius: 5px;
+        }
+        .remember-me {
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+        .remember-me input {
+            width: auto;
+            margin: 0;
+        }
+        .forgot-password {
+            text-align: right;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .forgot-password a {
+            text-decoration: none;
+            color: #f0a500;
+        }
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #f0a500;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #f0a500;
+        }
+        .register {
+            color: #ffffff;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .register a {
+            text-decoration: none;
+            color: #f0a500;
+            font-weight: bold;
+        }
+        .register a:hover {
+            text-decoration: underline;
+        }
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+
+
+
+    <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="../Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li> <a href="../pages/Blog.html">Blog</a></li>
+                <li> <a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li>  <a href="../pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+
+
+    <div class="login-container">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <div class="remember-me">
+            <label><input type="checkbox" id="remember"> Remember Me</label>
+        </div>
+
+        <p id="error-message" class="error"></p>
+        
+        <button onclick="validateLogin()">Login</button>
+
+        <div class="forgot-password">
+            <a href="forgot-password.html">Forgot Password?</a>
+        </div>
+
+        <div class="register">
+            Don't have an account? <a href="register.html">Register</a>
+        </div>
+    </div>
+
+
+
+     <!--Footer section-->
+     <footer>
+        <div class="footer">
+            <h2>CRONOZ</h2>
+            <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li><a href="../pages/Blog.html">Blog</a></li>
+                <li><a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li><a href="../pages/about-us.html">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Services</h2>
+            <ul>
+                <li>Digital Watches</li>
+                <li>Automatic Watches</li>
+                <li>Luxury Watches</li>
+                <li>Sports Watches</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Contacts</h2>
+            <p>+977 9876537843</p>
+            <p>977-01928762</p>
+            <p>Kamal Marga, Kathmandu</p>
+        </div>
+    
+        <div class="footer follow">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <img src="../Pictures/facebok.png" alt="Facebook">
+                <img src="../Pictures/instagram.png" alt="Instagram">
+                <img src="../Pictures/twiter.png" alt="Twitter">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

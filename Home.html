@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="This is a description of the web site">
+    <title>Website</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./JavaScript/Script.js"></script>
+</head>
+<body>
+
+    <!--internal css-->
+    <style>
+*{
+    margin:0%;
+    padding: 0%;
+    font-family: 'Arial', Helvetica, sans-serif;   
+}
+
+body{
+    min-height: 1256px;
+    background-color: rgb(186, 185, 185);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    font-size: 50px;
+    margin: 0;
+    padding: 0%;
+    text-align: center;
+} 
+
+.btw{
+    justify-content: center;
+    align-items: center;
+    display: flex;  /*Creats complex layouts*/
+}
+.botton {
+    margin-top: 2%;
+        font-size: 20px;
+        font-weight: bold;
+        background: #222;
+        width: 180px;
+        padding: 20px;
+        text-align: center;
+        text-decoration: none;        /*removes underlines and others*/
+        color: #ffffff;
+        border-radius: 2px;
+        cursor: pointer;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+        transition-duration: 0.7s;
+
+    }
+    .botton:hover, .botton:focus, .botton:active{
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+        transform: scale(1.1);
+
+    }
+    .image{
+        width: 100%;
+        height: 700px;
+        display: flex;       /*Creats complex layouts*/
+        align-items: center;
+        justify-content: center;
+    }     
+    .gallery{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .image-box{
+        width: 100px;
+        height: 500px;
+        margin: 10px;
+        border-radius: 50px;
+        background-image: url(./Pictures/I1.jpg);
+        background-size: cover;
+        background-position: center;
+        
+        transition: wisth 1s;
+    }
+    .image-box:nth-child(2){
+        background: url(./Pictures/I3.jpg);   /*gives bg image*/
+        background-size: cover;
+        background-position: center;
+    }
+    .image-box:nth-child(3){
+        background: url(./Pictures/I2.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+    .image-box:nth-child(4){
+        background: url(./Pictures/I4.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+    .image-box:nth-child(5){
+        background: url(./Pictures/I6.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+    .image-box:nth-child(6){
+        background: url(./Pictures/I5.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+    
+    .image-box h3{
+        color: #ffffff;
+        position: absolute;
+        bottom: 0;
+        left: 30px;
+        opacity: 0;
+        transition: bottom 1s, opacity 0.5s;
+    }
+    .image-box:hover{
+        width: 300px;
+        cursor: pointer;
+    }
+    .image-box:hover{
+        opacity: 1;
+        bottom: 25px;
+        transform: scale(1.2); 
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.9); 
+    }
+
+
+/*Slider css*/
+.image-slider {
+  margin-top: 3%;
+height: 580px;
+margin-left: 6%;
+margin-right: 6%;
+}
+
+.image-slider img {
+width: 100%;
+}
+
+.image-slider .slide-wrapp {
+width: 100%;
+height: 100%;
+box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.6);
+overflow: hidden;
+}
+
+.image-slider:hover{
+background: #f0a500;
+box-shadow: 0 0 15px rgba(0,0,0, 1);
+transform: scale(1.1);
+border-radius: 30px;
+}
+
+
+.wrapper{
+    width: 1300px;
+    margin: 5% auto 5%;
+    display: flex;
+    column-gap: 30px;
+}
+.single-price{
+    width: 33%;
+    background: #222;
+    float: left;
+    margin-top: 2%;
+    box-shadow: 1px 1px 20px rgba(0,0, 0,0.5);
+    text-align: center;
+    transition: 1s;
+}
+.price{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 2px solid #f0a500;
+    margin: 5% auto 0 auto;
+    text-align: center;
+}
+.deals{
+    margin-top: 10%;
+}
+.single-price{
+    font-size: 18px;    /*gives font size*/
+    color: #fff;
+    line-height: 3;
+}
+.price h2 {
+    font-size: 38px;
+    color: #fff;
+}
+.deals h4{
+    font-size: 14px;
+    font-weight: normal;
+    text-align: center;
+    color: #fff;
+    line-height: 1;
+}
+.single-price:hover{
+    background: #f0a500;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0, 1);
+    transform: scale(1.1);
+    border-radius: 25px;
+}
+.single-price:hover{
+    border-color: #fff;
+}
+
+
+
+.join{
+    margin-top: 3%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    column-gap: 30px;
+    margin-bottom: 5%;
+}
+
+.Login img:hover {
+             transform: scale(1.2); 
+             box-shadow: 0px 5px 15px #222; 
+        }
+
+.Locate img:hover {
+             transform: scale(1.2); 
+             box-shadow: 0px 5px 15px #222; 
+        }
+
+.Feadback img:hover {
+             transform: scale(1.2); 
+             box-shadow: 0px 5px 15px #222; 
+        }
+
+
+    </style>
+
+     <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="./Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li> <a href="./pages/Blog.html">Blog</a></li>
+                <li> <a href="./pages/image.html">Products</a></li>
+                <li><a href="./pages/Research.html">Research</a></li>
+                <li>  <a href="./pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+    <header><img src="./Pictures/W8.jpg" width="100%"></header>
+
+<!--Second section-->
+   <section>
+            <h1 style="font-weight: bolder;">Watches that makes trends</h1>
+            <p style="text-align: center; font-size: 20px;">Cronoz is a authentic Nepali watch brend, we only have physical stores in Nepal but we are spread all over the world throughour social media and online e-commerce website. we have been providing online servise to more then 146 country world wide. Even if you live anywhere in the world don't worry we offer free delivery service to more the 100 country world wide.
+                To buy from us click the buy now button below</p>
+           <section> 
+           <div class="btw"> <a class="botton" href="./pages/image.html">
+            Buy now</a>
+           </div>
+            <div class="image">
+                <div class="gallery">
+                    <div class="image-box"></div>
+                    <div class="image-box"></div>
+                    <div class="image-box"></div>
+                    <div class="image-box"></div>
+                    <div class="image-box"></div>
+                    <div class="image-box"></div>
+                </div>
+            </div>
+            </section>
+
+
+            <section>
+                <h1 style="font-weight: bold;">Currently most hypes watches</h1>
+                <p style="text-align: center; font-size: 20px;">In the aspect of selling done by us, following are the currently most hyped and buyed watches by our customers all around the world. </p>
+                <div class="image-slider">
+                    <div class="slide-wrapp">
+                        <div id="imag">
+                            <img id="slider-img" src="./Pictures/S13.webp" alt="Slider Image">
+                        </div>
+                    </div>
+                </div>
+                <script>
+                    var images = ['./Pictures/S1.jpg', './Pictures/S12.jpg', './Pictures/S8.jpg','./Pictures/S13.webp'];
+                    var x = 0;
+                    var imgElement = document.getElementById('slider-img'); // gets the image
+            
+                    setInterval(slider, 2000); // change image in 2 seconds
+            
+                    function slider() {
+                        x = (x + 1) % images.length; // loops back to 0 after all the image are displayed
+                        imgElement.setAttribute("src", images[x]); // changes the source of image
+                    }
+                </script>
+            
+              
+            </section>
+            
+
+    <section>
+        <h1 style="margin-top: 4%; font-weight: bold;">Our pricing</h1>
+        <p style="text-align: center; font-size:20px;">We offer different pricing for different types of watch, the following is the starting price for each watch class, it may go up or down depending to the offers. 
+            As this is our 5th year of working in watch market, currently we are offering 25% discounts on all watches so don't miss the chance and grab the offer as soon as posible. Following are the current pricing.
+        </p>
+        <div class="wrapper">
+            <div class="single-price">
+            <h1>Casual</h1>
+            <div class="price">
+                <h2>$33</h2>
+            </div>
+            <div calss="deals">
+                <h4>Tank mist dry LM</h4>
+                <h4>Alpine eagle eyes </h4>
+                <h4>Aquanaut authentic</h4>
+                <h4>Tudor of rainbow</h4>
+                <h4>Breitling blacpain</h4>
+                <h4>Vacheron constantic</h4>
+            </div>
+        </div>
+        <div class="single-price">
+            <h1>Fashion</h1>
+            <div class="price">
+                <h2>$133</h2>
+            </div>
+            <div calss="deals">
+                <h4>Tank mist dry LM</h4>
+                <h4>Alpine eagle eyes </h4>
+                <h4>Aquanaut authentic</h4>
+                <h4>Tudor of rainbow</h4>
+                <h4>Breitling blacpain</h4>
+                <h4>Vacheron constantic</h4>
+            </div>
+        </div>
+        <div class="single-price">
+            <h1>Luxury</h1>
+            <div class="price">
+                <h2>$233</h2>
+            </div>
+            <div calss="deals">
+                <h4>Tank mist dry LM</h4>
+                <h4>Alpine eagle eyes </h4>
+                <h4>Aquanaut authentic</h4>
+                <h4>Tudor of rainbow</h4>
+                <h4>Breitling blacpain</h4>
+                <h4>Vacheron constantic</h4>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section>
+        <h1 style="margin-top: 5%; font-weight: bolder;">Join our family</h1>
+        <p style="text-align: center; font-size:20px;">If you want to know more about us you can visit out 'About us' section thir you will find ever information about us, our team, team members and rool of each team member in the company. Follow the following link to visit 'About Us' section. 
+        </p>
+        <div class="btw" style="margin-bottom: 2%;"> <a class="botton" href="./pages/about-us.html">
+            Know us here</a>
+           </div>
+        <div class="join">
+        <div class="Login"><a href="./pages/login.html"><img src="./Pictures/log.png" width="400px" height="350px"></a></div> 
+        <div class="Locate"><a href="./pages/Map.html"><img src="./Pictures/Location.png" width="400px" height="350px"></a></div>
+        <div class="Feadback"><a href="./pages/Feadback.html"><img src="./Pictures/seggest.png" width="400px" height="350px"></a></div>
+        </div>
+    </section>
+
+    </section>
+
+    <!--Footer section-->
+    <footer>
+        <div class="footer">
+            <h2>CRONOZ</h2>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="./pages/Blog.html">Blog</a></li>
+                <li><a href="./pages/image.html">Products</a></li>
+                <li><a href="./pages/Research.html">Research</a></li>
+                <li><a href="./pages/about-us.html">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Services</h2>
+            <ul>
+                <li>Digital Watches</li>
+                <li>Automatic Watches</li>
+                <li>Luxury Watches</li>
+                <li>Sports Watches</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Contacts</h2>
+            <p>+977 9876537843</p>
+            <p>977-01928762</p>
+            <p>Kamal Marga, Kathmandu</p>
+        </div>
+    
+        <div class="footer follow">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <img src="./Pictures/facebok.png" alt="Facebook">
+                <img src="./Pictures/instagram.png" alt="Instagram">
+                <img src="./Pictures/twiter.png" alt="Twitter">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

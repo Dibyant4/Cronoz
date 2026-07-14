@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/styles.css">
+  <title>Blog</title>
+  <style>
+  body {
+    margin: 0; /* removes broweser's default margin*/
+    font-family: Arial, sans-serif;/*font*/
+            background-color: rgb(186, 185, 185);
+    }
+    
+    h1{
+      margin-top: 10%;
+    }
+    main {
+    display: flex;/*for horizontal layout*/
+    justify-content: space-between;/*provides space equal space between*/
+    align-items: flex-start;/*start's arranging the content for the start*/
+    padding: 20px;/*adds space inside the container*/
+    gap: 20px;/*adds space */
+    }
+    
+    .space {
+    display: flex;/*enables flex*/
+    flex-direction: column;/*vertically arragned*/
+    justify-content: center;/*centres content inside box */
+    align-items: center;/*centres the elemets */
+    flex: 1;/*size of flex*/
+    max-width: 30%;/*make sure all box fit in a horizontal way */
+    text-align: center;/*content text at centre */
+    padding: 20px;/* Includes padding,border in calcualtion */
+    box-sizing: border-box;/*adds a light border*/
+    border: 1px solid #ddd;/*border colour*/
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;/*rounds the border*/
+    box-shadow: 0 8px 12px -3px rgba(0, 0, 0, 0.7); /*adds a shadow*/
+    }
+    
+    
+    .space img {
+    max-width: 100%;/*make sure's that image is in the box*/
+    height: auto;
+    aspect-ratio: 16 / 9; /*set's ratio with user's resolution*/
+    object-fit: cover; /*ensures the image fits the container*/  
+    margin-bottom: 10px;/*adds space below fo text*/
+    border-radius: 5px;/*rounds the corner of image */
+    }
+    
+    
+    .redirect a {
+    text-decoration: none;
+    color: #f0a500;
+    font-weight: bold;
+    }
+    
+    .redirect a:hover {
+    text-decoration: underline;/*underline's the redirect link*/
+    }
+    h2{
+      text-align: center;
+    }
+    .photo{
+      height: 40px;
+      width: 40px;
+    }
+    .mainbox{
+      margin-bottom: 2%;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      justify-content: center;
+    }
+    .newsletter{
+      color: #000000;
+    }
+    </style>
+</head> 
+  </header>
+  <body>
+
+    <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="../Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li> <a href="../pages/Blog.html">Blog</a></li>
+                <li> <a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li>  <a href="../pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+
+    <!--main header-->
+    <h1  style="text-align: center; color: #000000;">Latest Articles</h1>
+  <main>
+    <div class="space"><!--div -->
+      <img class="c1" src="../Pictures/rollyy.jpg" alt="pros"><!--image-->
+      <p class="bio">Positive impact of technology on watches</p><!--sub heading of individuals-->
+      <p class="redirect"><a href="../pages/blog1.html">Read more</a></p><!--redirect -->
+    </div>
+
+    <div class="space">
+      <img class="c2" src="../Pictures/negative1.jpg" alt="cons"><!--image-->
+      <p class="bio">Negative impacts caused by technology on watches</p><!--sub heading of individuals-->
+      <p class="redirect"><a href="../pages/blog2.html">Read more</a></p><!--redirect -->
+    </div>
+    
+    <div class="space">
+      <img class="c3" src="../Pictures/tech boost.jpg" alt="summary"><!--image-->
+      <p class="bio">How technology has affected the sales of watches?</p><!--sub heading of individuals-->
+      <p class="redirect"><a href="../pages/blog3.html">Read more</a></p><!--redirect -->
+    </div>
+  </main>
+</body>
+<div class="newsletter">
+  <h2>Subscribe For Our Newest Article's !!</h2>
+</div>
+<div class="mainbox">
+  <img src="../Pictures/mail.jpg" alt="icon" class="photo">
+  <input type="email" placeholder="Enter your email" class="input">
+  <button onclick="validateEmail()">Subscribe</button><!--When this button is clicked js function is run -->
+</div>
+<script>
+  function validateEmail() {
+    var email = document.querySelector(".input").value; //inseted email is stored in var email
+
+    if (email == "") { // condition to check email 
+        alert("Please Insert a Valid Email!!"); 
+    } else {
+        alert("Thank you for subscribing!!");
+    }
+}
+</script>
+
+ <!--Footer section-->
+ <footer>
+  <div class="footer">
+      <h2>CRONOZ</h2>
+      <ul>
+          <li><a href="../Home.html">Home</a></li>
+          <li><a href="../pages/Blog.html">Blog</a></li>
+          <li><a href="../pages/image.html">Products</a></li>
+          <li><a href="../pages/Research.html">Research</a></li>
+          <li><a href="../pages/about-us.html">About Us</a></li>
+      </ul>
+  </div>
+  
+  <div class="footer">
+      <h2>Services</h2>
+      <ul>
+          <li>Digital Watches</li>
+          <li>Automatic Watches</li>
+          <li>Luxury Watches</li>
+          <li>Sports Watches</li>
+      </ul>
+  </div>
+  
+  <div class="footer">
+      <h2>Contacts</h2>
+      <p>+977 9876537843</p>
+      <p>977-01928762</p>
+      <p>Kamal Marga, Kathmandu</p>
+  </div>
+
+  <div class="footer follow">
+      <h2>Follow Us</h2>
+      <div class="social-icons">
+          <img src="../Pictures/facebok.png" alt="Facebook">
+          <img src="../Pictures/instagram.png" alt="Instagram">
+          <img src="../Pictures/twiter.png" alt="Twitter">
+      </div>
+  </div>
+</footer>
+
+</html>

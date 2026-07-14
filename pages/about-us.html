@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+
+        /*Setting default margin and padding of 0px for all component*/
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        body{
+            background-color: rgb(186, 185, 185);
+        }
+
+        
+        .image-div{
+  height: 100%;
+  width: 100%;
+  background-image: url(../Pictures/watch-collection.jpg);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.image-div h1, .image-div p{
+  color: wheat;
+  padding-left: 50px;
+}
+
+/*styling our mission section*/
+.mission-div{
+  height: 100%;
+  width: 80%;
+}
+
+/*now adding appropriate height and styles for the title section along with its title named as "Our Mission"*/
+
+.mission-title-section{
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-title{
+  font-size: 25px;
+  margin-top: 30px;
+}
+
+/*now styling where the paragraph of our mission is written*/
+.mission-content-section{
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-content{
+  font-size: 22px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/*Styling our team section*/
+.our-team-title{
+  height: 6%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-team-content{
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-team-content p{
+  height: 60%;
+  width: 80%;
+}
+
+.team-member-section{
+  height: 74%;
+  display: flex;
+  justify-content: center;
+}
+
+.team-member-div{
+  width: 80%;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.team-member-3{
+  height: 50%;
+  display: flex;
+}
+
+.team-member-3-div{
+  width: 33.33%;
+  border-right: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.team-member-2{
+  height: 50%;
+  display: flex;
+}
+
+.team-member-2-div{
+  width: 50%;
+  border-right: 2px solid black;
+}
+
+/*Styling team image section*/
+.team-member-image-section{
+  height: 80%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Styling team image*/
+.team-member3-image{
+  height: 90%;
+  width: 60%;
+}
+
+.team-member2-image{
+  height: 90%;
+  width: 40%;
+}
+
+.team-member-img{
+  height: 100%;
+  width: 100%;
+  border-radius: 20px;
+}
+
+/*Styling team member name section*/
+.team-member-name-section, .team-member-role-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Styling team member role section*/
+.team-member-role-section a{
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+.team-member-role-section a:hover{
+  color: blue;
+  text-decoration: 1.7px underline rgb(18, 7, 92);
+}
+ 
+
+/*styling the div for our services section*/
+.our-services-div{
+  height: 100%;
+  width: 80%;
+  margin-top: 90px;
+}
+
+/*Styling the title section where there is "Our Service" written*/
+.our-services-title-section{
+  height: 15%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-services-title{
+  font-size: 20px;
+}
+
+.our-services-content-section{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-services-container{
+  width: 33.33%;
+  height: 100%;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.our-services-h1{
+  height: 15%; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 19px;
+  border-top-right-radius: 19px;
+}
+
+.our-services-paragraph{
+  height: 85%;
+  border-bottom-left-radius: 19px;
+  border-bottom-right-radius: 19px;
+  display: flex;
+  justify-content: center;
+}
+
+
+/*Styling for form section where form link is given*/
+
+.form-content{
+  height: 65%;
+  font-size: 24px;
+  padding: 15px;
+  margin-top: 150px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+.form-content-link{
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255, 0, 0);
+  font-size: 35px;
+    font-weight: bolder;
+}
+.form-content-link:hover{
+  color: #f0a500;
+  padding-left: 1.5px;
+}
+
+
+
+        #image-section{
+            height: 600px;
+        }
+
+        /*Styling the our mission section*/
+        #mission-section{
+            height: 250px;
+            width: 100%;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        #our-team-section{
+            height: 900px;
+        }
+
+        #our-services-section{
+            height: 400px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #form-section{
+            margin-bottom: 8%;
+            height: 180px;
+            width: 100%;
+            margin-top: 18px;
+            display:flex;
+            justify-content: center;
+        }
+
+        .cv-anchor{
+            text-decoration: none;
+            color: rgb(9, 11, 125);
+        }
+
+        .cv-anchor:hover{
+            text-decoration: underline;
+            cursor: pointer;
+            color: rgba(9, 11, 125, 0.86);
+        }
+        .watch-sale-img{
+            width: 200px;
+            height: 170px;
+            margin-left: 100px;
+           
+        }
+        .customization-img{
+            width: 200px;
+            height: 170px; 
+            margin-left: 100px;
+        }
+        .warranty-guarantee-img{
+            width: 200px;
+            height: 170px;
+            margin-left: 100px;
+        }
+
+        
+    </style>
+</head>
+<body>
+   
+   <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="../Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li> <a href="../pages/Blog.html">Blog</a></li>
+                <li> <a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li>  <a href="../pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+    
+    <!--Styling image section-->
+    <section>
+        <div id="image-section">
+            <div class="image-div">
+                <div style="width: 80%; height: 80px;;">
+                <h1 style="font-size: 35px;"><i>Digital and marketing company for premium watches.</i></h1>
+                <p style="font-size: 18px;"><i>Welcome to Chronoz where precision meets style! We deliver stunning and elegant watches to upgrade your fashion.</i></p>
+                </div>
+            </div>
+        </div>
+    </section>
+     
+    <!--Our mission section-->
+    <section>
+        <!--Creating mission section with suitable divs inside and elaborating our mission inside this section-->
+        <div id="mission-section">
+            <div class="mission-div">
+                <div class="mission-title-section">
+                    <div class="mission-title">
+                        <h1>Mission</h1>
+                    </div>
+                </div>
+                <div class="mission-content-section">
+                    <div class="mission-content">
+                        <p >
+                            We believe not just growing bigger, but in growing better. We are dedicated to design the alluring watches to elevate the power of your work.
+                         We aim to provide the affordable watches with luxurious designs and reliable performances. Our website is compactible for variety of watches of your desires.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div id="our-team-section">
+            <div class="our-team-title" >
+                <h1 style="font-size: 30px;">Our Team</h1>
+            </div>
+            <div class="our-team-content">
+                <p style="font-size: 22px; font-family:Arial, Helvetica, sans-serif;">We are the team of five members including the leaders, data scientists, mathematicians, who has incredible experience in watch design, crafts and more. 
+                    We are the passionate group of professionals indulged in designing, crafting and providing the best of the best.</p>
+            </div>
+            <div class="team-member-section">
+                <div class="team-member-div">
+                    <div class="team-member-3">
+                        <div class="team-member-3-div">
+                            <div class="team-member-image-section">
+                                <div class="team-member3-image">
+                                    <img class="team-member-img"  src="../Pictures/dibyant-image.jpg" alt="dibyant">
+                                </div>
+                            </div>
+                            <div style="padding-top: 12px; " class="team-member-name-section">
+                                <h2>Dibyant Bhatta</h2>
+                            </div>
+                            <div class="team-member-role-section">
+                                <a href="../pages/dibyant-cv.html"><p>Web Designer</p></a>
+                            </div>
+                        </div>
+                        <div class="team-member-3-div">
+                            <div class="team-member-image-section">
+                                <div class="team-member3-image">
+                                    <img class="team-member-img"  src="../Pictures/shreyansh-image.jpeg" alt="dibyant">
+                                </div>
+                            </div>
+                            <div style="padding-top: 12px; " class="team-member-name-section">
+                                <h2>Shreyansh Bhandari</h2>
+                            </div>
+                            <div class="team-member-role-section">
+                                <a href="../pages/shreyansh-cv.html"><p>Web Developer</p></a>
+                            </div>
+                        </div>
+                        <div style="border-right: 0px;" class="team-member-3-div">
+                            <div class="team-member-image-section">
+                                <div class="team-member3-image">
+                                    <img class="team-member-img"  src="../Pictures/anuja-image.jpeg" alt="dibyant">
+                                </div>
+                            </div>
+                            <div style="padding-top: 12px; " class="team-member-name-section">
+                                <h2>Anuja Dahal</h2>
+                            </div>
+                            <div class="team-member-role-section">
+                                <a href="../pages/anuja-cv.html"><p>Content Writer</p></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member-2">
+                        <div class="team-member-2-div">
+                            <div class="team-member-image-section">
+                                <div class="team-member2-image">
+                                    <img class="team-member-img"  src="../Pictures/soyash-image.jpeg" alt="dibyant">
+                                </div>
+                            </div>
+                            <div style="padding-top: 12px; " class="team-member-name-section">
+                                <h2>Soyash Karmacharya</h2>
+                            </div>
+                            <div class="team-member-role-section">
+                                <a href="../pages/soyash-cv.html"><p>Web Project Manager</p></a>
+                            </div>
+                        </div>
+                        <div class="team-member-2-div">
+                            <div class="team-member-image-section">
+                                <div class="team-member2-image">
+                                    <img class="team-member-img"  src="../Pictures/subodh-image.jpg" alt="dibyant">
+                                </div>
+                            </div>
+                            <div style="padding-top: 12px; " class="team-member-name-section">
+                                <h2>Subodh Giri</h2>
+                            </div>
+                            <div class="team-member-role-section">
+                                <a href="../pages/subodh-cv.html"><p>Social Media Manager</p></a>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Our services-->
+    <section>
+        <div id="our-services-section">
+            <div class="our-services-div">
+                <div class="our-services-title-section">
+                    <div class="our-services-title">
+                     <h1>Our Services</h1>
+                    </div>
+                </div>
+                <div class="our-services-content-section">
+                    <div class="our-services-container">
+
+                        <div class="our-services-h1"><h1>Watch sales</h1></div>
+                    <div class="watch-sale-img"> 
+                        <img style="height: 100%; width: 100%;" src="../Pictures/watch-sales.jpg" alt="watch sales">
+                    </div>
+        
+                        <p style="margin: 30px;"> At Chronoz, we deliever not just the products but also exclusive time-to-time sales for making your experience better.
+                            With the wide range of watches, we ensure that you can find a high-quality luxurious watches at peerless price, without compromising on your style.
+                        </p>
+                        
+
+                    </div>
+
+                    <div class="our-services-container" style="margin-left: 10px;">
+                        <div class="our-services-h1"><h1>Customization</h1></div>
+                        <div class="customization-img">
+                            <img style="height: 100%; width: 100%;" src="../Pictures/customize.png" alt="customize">
+                        </div>
+                        <p style="margin: 30px;"> We know every individuals has unique preferences so we offer the Customization services allowing you to personalize your watches according to your preferences.
+                            We make sure to design the watches with the detail craftmanship.
+                        </p>
+
+                        <div class="our-services-paragraph">
+                            
+                        </div>
+                    </div>
+
+                    <div class="our-services-container " style="margin-left: 10px;">
+                        <div class="our-services-h1"><h1>Warranty | Guarantee</h1></div>
+                        <div class="warranty-guarantee-img">
+                            <img style="height: 100%; width: 100%;" src="../Pictures/warrenty.png" alt="warranty-guarantee">
+                        </div>
+                        <p style="margin:30px"> We are focused on providing you Warranty and Guarantee in all our collections. The Warranty and Guarantee depends upon the watches ensuring that they meet high-quality of manufacturing.
+                            Now, enjoy your purchase without worrying about anything.Our Warranty and Guarantee will safeguard you in every step.
+                        </p>
+
+                        <div class="our-services-paragraph">
+                            <p style="font-size: 18px; padding-top: 10px;">
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!--This includes a form section of our web page-->
+        <div id="form-section">
+            <div class="form-content">
+                <h3> Please drop your opinion on  our page.</h3>
+                <p>We would love to hear your thoughts on our page.</p>
+                <a class="form-content-link" href="../pages/Feadback.html"> Form link </a>
+            </div>
+        </div>
+    </section>
+
+      <!--Footer section-->
+    <footer>
+        <div class="footer">
+            <h2>CRONOZ</h2>
+            <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li><a href="../pages/Blog.html">Blog</a></li>
+                <li><a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li><a href="../pages/about-us.html">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Services</h2>
+            <ul>
+                <li>Digital Watches</li>
+                <li>Automatic Watches</li>
+                <li>Luxury Watches</li>
+                <li>Sports Watches</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <h2>Contacts</h2>
+            <p>+977 9876537843</p>
+            <p>977-01928762</p>
+            <p>Kamal Marga, Kathmandu</p>
+        </div>
+    
+        <div class="footer follow">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <img src="../Pictures/facebok.png" alt="Facebook">
+                <img src="../Pictures/instagram.png" alt="Instagram">
+                <img src="../Pictures/twiter.png" alt="Twitter">
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

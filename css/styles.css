@@ -1,0 +1,172 @@
+/**/
+/*External css for navigation bar and fooyer for all pages*/
+*,
+*:before,
+*:after{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/*Nav bar css*/
+nav{
+  width: 100%;
+  height: 12%;
+  display: flex;     /*creats a layout*/
+  align-items: center;      /*alines items in the center*/
+  justify-content: space-between;
+  background-color: rgba(0,0,0,0.6);    /*sets background color*/
+  position: fixed;    /*make the position fix*/
+  top: 0;
+  color: rgb(255, 255, 255);
+  padding: 25px 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: x-large;
+  font-weight: 600;     /*Gives boldness of font*/
+  backdrop-filter: blur(5px);
+  box-shadow: 0 20px 30px rgba(0,0,0,15);
+}
+nav ul {
+  list-style-type: none;  /*removes listing*/
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+nav ul li {
+  margin-right: 20px;        /*Gives margin in right side*/
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color:  #ffcc00; /* change hover color */
+  transform: scale(1.1); /* zoom effect */
+}
+
+header{
+  height: 700px;
+  background-size: cover;        /*the image covers the backgroun*/
+  background-position: center;       
+}
+ul{
+  list-style: none;
+}
+li{
+  display: inline-block;
+}
+li a{
+  margin-left: 50px;   /*gives margin in left side*/
+}
+nav a{
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+/* Footer css */
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 8%;
+  display: flex;             /*creats a layout*/
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+  border-top: 3px solid #f0a500;
+  flex-wrap: wrap; /* Makes it responsive */
+  position: relative; /* Helps in placing the image at the bottom */
+}
+
+/* Make each footer section flexible */
+.footer {
+  flex: 1;
+  min-width: 220px;
+  margin-bottom: 20px;
+}
+
+/* Footer Headings */
+.footer h2 {
+  font-size: 35px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #f0a500;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* make the links and service items appear vertically */
+.footer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;           /*Creats complex layouts*/
+  flex-direction: column; /* makes items appear one below another */
+  gap: 10px; /* adds space between them */
+}
+
+.footer ul li {
+  font-size: 16px;
+}
+
+.footer a {
+  color: #f0a500;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease-in-out;
+  display: block; /*ensures each link takes a full line */
+}
+
+.footer a:hover {
+  color: #ffcc00;
+}
+
+/* aragraph styling */
+.footer p {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+/* Social Media Section */
+.footer.follow {
+  text-align: center;     /*aligns the text in center*/
+}
+
+.footer.follow .social-icons {
+  display: flex;         /*Creats complex layouts*/
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.footer.follow img {
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+  border-radius: 50%;
+  background-color: #fff;
+  padding: 5px;
+}
+
+.footer.follow img:hover {
+  transform: scale(1.2);
+  box-shadow: 0px 5px 15px rgba(255, 204, 0, 0.6);
+}
+
+
+
+
+

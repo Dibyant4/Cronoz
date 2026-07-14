@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+        <title>MEN's</title>
+        <meta name="description" content="Course work" />
+		<meta name="keywords" content="HTML" />
+		<meta name="author" content="MEN's" />
+            <link rel="stylesheet" href="../css/styles.css">
+            <style>
+                body {
+                    margin-top: 10%;
+                    background-color: rgb(186, 185, 185);
+
+                }
+                
+
+
+/* Utility stylings */
+.lg-title,
+.md-title,
+.sm-title{
+    font-family: 'Roboto', sans-serif;
+    padding: 9.6px 0;
+    text-transform: capitalize;
+}
+.lg-title{
+    
+    font-weight: 500;
+    text-align: center;
+    padding: 20.8px 0;
+    opacity: 0.9;
+}
+.md-title{
+    font-size: 32px;
+    font-family: 'Roboto', sans-serif;
+}
+.sm-title{
+    font-weight: 300;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.text-light{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    opacity: 0.5;
+    margin: 6.4px 0;
+}
+
+/* product section */
+.products{
+    padding: 51.2px 0;
+}
+.products .text-light{
+    text-align: center;
+    width: 70%;
+    margin: 14.4px auto;
+}
+.product{
+    margin: 32px;
+}
+.product-content{
+    padding: 48px 8px 32px 8px;
+    cursor: pointer;
+}
+.product-img{
+    box-shadow: 0 0 30px 10px var(--white-light);
+    width: 200px;
+    height: 245px;
+    margin: 0 auto;
+    border-radius: 50%;
+    transition: 0.5s ease;
+}
+.product-btns{
+    display: flex;
+    justify-content: center;
+    margin-top: 22.4px;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+.btn-cart, .btn-buy{
+    background: transparent;
+    border: 1px solid black;
+    padding: 12.8px 0;
+    width: 125px;
+    font-family: inherit;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    transition: all 0.6s ease;
+    
+}
+.btn-cart{
+    background: black;
+    color: white;
+}
+
+.btn-buy{
+    background: white;
+}
+.btn-buy:hover{
+    color: #fff;
+}
+.product-info{
+    background: white;
+    padding: 32px;
+}
+.product-info-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.rating span{
+    color: var(--carribean-green);
+}
+.product-name{
+    color: black;
+    display: block;
+    text-decoration: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.product
+.product-price{
+    padding-top: 9.6px;
+    padding-right: 9.6px;
+    display: inline-block;
+}
+
+.product-price:first-of-type{
+    text-decoration: line-through;
+}
+.product-img img{
+    transition: transform 0.6s ease;
+}
+.product:hover .product-img img{
+    transform: scale(1.1);
+}
+.product:hover .product-btns{
+    opacity: 1;
+}
+.off-info .sm-title{
+    color: white;
+    display: inline-block;
+    padding: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    z-index: 1;
+    letter-spacing: 3px;
+    cursor: pointer;
+}
+
+
+            </style>
+        </head>
+        <body>
+
+            <!--navbar section-->
+   <div class="container">
+    <nav>
+         <img src="../Pictures/Logoo.png" width="250px" height="95px">
+          <ul>
+                <li><a href="../Home.html">Home</a></li>
+                <li> <a href="../pages/Blog.html">Blog</a></li>
+                <li> <a href="../pages/image.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li>  <a href="../pages/about-us.html">About us</a></li>
+          </ul>
+    </nav>
+            <div class = "product">
+                <div class = "product-content">
+                    <div class = "product-img">
+                        <img src = "../Pictures/rolex1.jpg" height="250px" width="200" alt = "product image">
+                    </div>
+                    <div class = "product-btns">
+    
+                        <button type = "button" class = "btn-cart" onclick="alert('Product added to cart!')"> add to cart
+                            <span><i class = "fas fa-plus"></i></span>
+                        </button>
+                        <button type = "button" class = "btn-buy"> 
+                            <a href="../pages/Mdesc.html"> buy now </a>
+                            <span><i class = "fas fa-shopping-cart"></i></span>
+                        </button>
+                    </div>
+                    <div class="review-stars" style="text-align:center; margin-top: 10px;">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+    
+                <div class = "product-info">
+                    <div class = "product-info-top">
+                        <h2 class = "sm-title">WATCH</h2>
+                    </div>
+                    <a href = "#" class = "product-name">mens watch rolex, new product</a>
+                    <br><a href = "#" class = "product-name">About this item</a>
+                    
+                        <li>Rolex Datejust 126300 Stainless steel Silver United States.</li>
+                        <br><li>Dial with Large Dot and Index Hour Markers.</li>
+                        <br><li>18k white gold fluted bezel.</li>
+                </div>
+         
+                <div class = "off-info">
+                    <h2 class = "sm-title">25% off</h2>
+                </div>
+            </div>
+
+ <!--Footer section-->
+ <footer>
+    <div class="footer">
+        <h2>CRONOZ</h2>
+        <ul>
+            <li><a href="../Home.html">Home</a></li>
+            <li><a href="../pages/Blog.html">Blog</a></li>
+            <li><a href="../pages/image.html">Products</a></li>
+            <li><a href="../pages/Research.html">Research</a></li>
+            <li><a href="../pages/about-us.html">About Us</a></li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        <h2>Services</h2>
+        <ul>
+            <li>Digital Watches,</li>
+            <li>Automatic Watches,</li>
+            <li>Luxury Watches,</li>
+            <li>Sports Watches</li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        <h2>Contacts</h2>
+        <p>+977 9876537843</p>
+        <p>977-01928762</p>
+        <p>Kamal Marga, Kathmandu</p>
+    </div>
+
+    <div class="footer follow">
+        <h2>Follow Us</h2>
+        <div class="social-icons">
+            <img src="../Pictures/facebok.png" alt="Facebook">
+            <img src="../Pictures/instagram.png" alt="Instagram">
+            <img src="../Pictures/twiter.png" alt="Twitter">
+        </div>
+    </div>
+</footer>
+
+        </body>
+    </html>
