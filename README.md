@@ -131,13 +131,15 @@ Throughout this project I strengthened my understanding of:
 
 ---
 
-# 👨‍💻 Author
+# 👥 Team
 
-## Dibyant Bhatta
+This project was developed collaboratively as part of an academic team project.
 
-**Creative Technologist • Software Developer • UI/UX Designer**
-
-Passionate about building modern software, interactive web experiences, and creative technology solutions.
+### My Contributions
+- Front-end development
+- UI/UX design
+- Feature implementation
+- Testing & debugging
 
 ---
 
