@@ -44,7 +44,24 @@ The website follows a clean layout and intuitive navigation, allowing users to b
 
 ## 📸 Project Preview
 
-> *(Add screenshots of your homepage, products page, blog page, and responsive layout here.)*
+### 🏠 Home Page
+![Home Page](Cronoz-Home.png)
+
+### ℹ️ About Page
+![About Page](Cronoz-About.png)
+
+### 📰 Blog Page
+![Blog Page](Cronoz-Blog.png)
+
+### 🛍️ Product Page
+![Product Page](Cronoz-Product.png)
+
+### 🔬 Research Page
+![Research Page](Cronoz-Research.png)
+
+### 💼 Work Showcase
+![Work 1](Cronoz-Work1.png)
+![Work 2](Cronoz-Work2.png)
 
 ---
 
