@@ -1,95 +1,148 @@
-# 🛒 Cornoz Responsive E-Commerce Website
+<div align="center">
 
-Cornoz is a responsive multi-page e-commerce website developed using **HTML, CSS, and JavaScript**. The project was designed to deliver a modern and user-friendly online shopping experience while demonstrating front-end web development, responsive design, and interactive user interface implementation.
+# 🛒 Cornoz
 
-The website follows a clean layout and intuitive navigation, allowing users to browse products, explore categories, read blogs, and learn more about the company through dedicated pages. Throughout the project, emphasis was placed on usability, responsive design, and creating an engaging user experience across different screen sizes.
+### Modern Responsive E-Commerce Website
+
+A clean, responsive front-end e-commerce website built using **HTML**, **CSS**, and **JavaScript**, focused on delivering an intuitive shopping experience with modern UI design and interactive functionality.
+
+<br>
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge)
+
+</div>
 
 ---
 
-## ✨ Features
+# 📖 About
 
-- 🏠 Modern and responsive homepage
-- 🛍️ Product catalogue with category navigation
-- 📄 Individual product pages
+Cornoz is a responsive multi-page e-commerce website designed and developed from scratch to explore modern front-end web development principles. The project focuses on creating an engaging shopping experience through clean layouts, responsive design, and interactive user interfaces.
+
+Every page was carefully planned and implemented to demonstrate responsive web design, intuitive navigation, and practical JavaScript functionality while maintaining a visually consistent user experience across desktop, tablet, and mobile devices.
+
+---
+
+# ✨ Key Features
+
+- 🏠 Modern responsive homepage
+- 🛍️ Product catalogue
+- 📦 Individual product pages
+- 🔍 Product categories
 - 📰 Blog section
-- 🔍 Research page
+- 🔬 Research page
 - 👥 About Us page
 - 📞 Contact page
-- ✅ JavaScript-based form validation
-- 📱 Responsive design for desktop, tablet, and mobile devices
-- 🎨 Clean and intuitive user interface
+- ✅ Client-side form validation
+- 📱 Mobile-friendly responsive design
+- 🎨 Clean and modern UI
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
+| Front-End | Tools |
+|------------|------|
+| HTML5 | Visual Studio Code |
+| CSS3 | Git |
+| JavaScript | GitHub |
+
+---
+
+# 📂 Project Structure
+
+```text
+Cornoz/
+│
+├── assets/
+│
+├── css/
+│   ├── style.css
+│   ├── products.css
+│   ├── blog.css
+│   └── ...
+│
+├── js/
+│   ├── script.js
+│   ├── validation.js
+│   └── ...
+│
+├── images/
+│
+├── index.html
+├── products.html
+├── about.html
+├── research.html
+├── blog.html
+├── contact.html
+│
+└── README.md
+```
+
+---
+
+# 🖼️ Project Gallery
+
+| Home Page | Product Page |
+|-----------|--------------|
+| ![](Cronoz-Home.png) | ![](Cronoz-Product.png) |
+
+| About Page | Blog Page |
+|-----------|-----------|
+| ![](Cronoz-About.png) | ![](Cronoz-Blog.png) |
+
+| Research Page | Work Showcase |
+|--------------|---------------|
+| ![](Cronoz-Research.png) | ![](Cronoz-Work1.png) |
+
+---
+
+# 🎯 What I Learned
+
+Throughout this project I strengthened my understanding of:
+
 - Responsive Web Design
-
----
-
-## 📚 Skills Demonstrated
-
-- Front-End Web Development
-- Responsive Website Design
+- HTML5 Semantic Structure
+- CSS Flexbox & Grid
+- JavaScript DOM Manipulation
+- Client-side Form Validation
 - UI/UX Design Principles
-- DOM Manipulation
-- Client-Side Form Validation
-- Website Navigation Design
 - Website Testing & Debugging
+- Cross-page Navigation
+- Component Reusability
+- Clean Code Practices
 
 ---
 
-## 📸 Project Preview
+# 🚀 Future Improvements
 
-### 🏠 Home Page
-![Home Page](Cronoz-Home.png)
-
-### ℹ️ About Page
-![About Page](Cronoz-About.png)
-
-### 📰 Blog Page
-![Blog Page](Cronoz-Blog.png)
-
-### 🛍️ Product Page
-![Product Page](Cronoz-Product.png)
-
-### 🔬 Research Page
-![Research Page](Cronoz-Research.png)
-
-### 💼 Work Showcase
-![Work 1](Cronoz-Work1.png)
-![Work 2](Cronoz-Work2.png)
+- User Authentication
+- Shopping Cart
+- Wishlist
+- Product Search
+- Product Filtering
+- Payment Gateway
+- Backend Integration
+- Database Support
+- Admin Dashboard
+- Product Reviews & Ratings
 
 ---
 
-## 🎯 Project Objectives
+# 👨‍💻 Author
 
-- Develop a fully responsive e-commerce website using core web technologies.
-- Create an intuitive shopping experience with clear navigation.
-- Apply modern UI/UX principles to improve usability.
-- Strengthen front-end development skills through practical implementation.
-- Demonstrate responsive layouts and interactive functionality.
+## Dibyant Bhatta
 
----
+**Creative Technologist • Software Developer • UI/UX Designer**
 
-## 🚀 Future Improvements
-
-- User authentication and account management
-- Shopping cart functionality
-- Product search and filtering
-- Wishlist feature
-- Backend integration with a database
-- Online payment gateway
-- Product reviews and ratings
-- Admin dashboard for product management
+Passionate about building modern software, interactive web experiences, and creative technology solutions.
 
 ---
 
-## 👨‍💻 Author
+<div align="center">
 
-**Dibyant Bhatta**
+### ⭐ If you found this project interesting, consider giving it a star!
 
-BSc (Hons) Computing Student | Software Developer | UI/UX Designer
+</div>
